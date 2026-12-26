@@ -1,9 +1,9 @@
-# life chris - Suivi de dépenses
+# Life Chris - Suivi de dépenses
 
 ## Obtenir l'APK
 1. Créer un dépôt GitHub et y envoyer tout le contenu de ce dossier (y compris `.github`).
 2. Onglet **Actions** > **Build APK** (la branche doit s'appeler `main`).
-3. À la fin, télécharger **Chistiant-APK**, dézipper, installer `app-release.apk`.
+3. À la fin, télécharger **LifeChris-APK**, dézipper, installer `app-release.apk`.
 
 ## Clé de signature (à faire avant de donner l'application)
 Sans elle, chaque build est signé différemment : il faut désinstaller pour mettre à jour,
